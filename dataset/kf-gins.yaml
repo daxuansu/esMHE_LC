@@ -44,7 +44,7 @@ gnss_outage:
 #   oosm : Stage 1/2 仅做历史节点缓存和迟到观测匹配验证
 # MHE 模式下会把迟到 GNSS 插回窗口内对应历史节点，并从该节点重传播到窗口末端
 gnss_delay:
-  enable: true
+  enable: false
   delay_steps: 3
   kf_mode: "naive"
 
